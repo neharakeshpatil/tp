@@ -1,38 +1,130 @@
-.App {
-  text-align: center;
+/* General styles for the container */
+.container {
+  margin-top: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Styling for the main title */
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  font-weight: bolder;
+  color: #744d00; /* Blue color for the title */
+  margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Styling for the input group */
+.input-group {
+  margin-bottom: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Styling for the add button */
+.add-button {
+  margin-left: 10px;
+  background-color: #000000; /* Black color for the add button */
+  border-color: #000000; /* Match border color with background */
+}
+
+/* Flex layout for task columns */
+.task-columns {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Styling for task columns */
+.task-column {
+  padding: 20px;
+  border-radius: 8px;
+  /*box-shadow: 5px 10px #868686;*/
   display: flex;
   flex-direction: column;
+}
+
+/* Incomplete tasks column styles */
+.incomplete-column {
+  background-color: #FAEED1; /* White background for the column */
+  border: 3px solid #BBAB8C; /* Black border for incomplete tasks */
+}
+
+/* Completed tasks column styles */
+.completed-column {
+  background-color: #FAEED1; /* Light gray background for the column */
+  border: 3px solid #BBAB8C; /* Dark gray border for completed tasks */
+}
+
+/* Centering the headings (or lists) inside their columns */
+.incomplete-column h4,
+.completed-column h4 {
+  text-align: center; /* Center the headings text */
+  margin-bottom: 20px; /* Space below the heading */
+  color: #744d00;
+  font-weight: bold;
+}
+
+/* Centering the list items inside their columns */
+.incomplete-column .list-group,
+.completed-column .list-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center horizontally */
+  padding: 0; /* Remove default padding */
+  width: 100%; /* Make sure list takes up full width of column */
+}
+
+/* Styling for list group items */
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%; /* Full width to align items within */
+  max-width: 600px; /* Optional: limit maximum width for better readability */
 }
 
-.App-link {
-  color: #61dafb;
+/* Styling for incomplete tasks */
+.incomplete-task {
+  background-color: #FDF7E4; /* White background for incomplete tasks */
+  color: #343a40; /* Dark text color */
+  border: 2px solid #DED0B6; /* Light gray border for definition */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Styling for completed tasks */
+.completed-task {
+  text-decoration: line-through;
+  background-color: #FDF7E4; /* Light gray background for completed items */
+  color: #343a40; /* Dark gray text color */
+  border: 2px solid #DED0B6;
+}
+
+/* Styling for buttons within list items */
+.list-btn {
+  margin-left: 5px;
+  color: #495057; /* Dark color for button text */
+}
+
+.list-btn:hover {
+  background-color: #f8f9fa; /* Light background on hover */
+}
+/* Styling for the add button */
+.add-button {
+  margin-left: 10px;
+  background-color: #000000; /* Black color for the add button */
+  border-color: #000000; /* Match border color with background */
+  color: white; /* White text for better contrast */
+  transition: background-color 0.3s, color 0.3s; /* Smooth transition for hover effect */
+}
+
+/* Add hover effect for the add button */
+.add-button:hover {
+  background-color: #28a745; /* Green color on hover */
+  color: white; /* Keep text white on hover */
+}
+body {
+  background-color: #f5e0af; /* Brown color for the full background */
+  color: #ffffff; /* White text color for better contrast */
+  margin: 0; /* Remove default margin */
+  font-family: Arial, sans-serif; /* Set a default font */
 }
